@@ -1,11 +1,10 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
-    "config:recommended",
-    "helpers:pinGitHubActionDigests",
-    ":dependencyDashboard",
+    "config:best-practices",
     ":semanticCommitsDisabled"
   ],
+  "ignorePresets": ["security:minimumReleaseAgeNpm"],
   "timezone": "Europe/Berlin",
   "schedule": ["before 6am on monday"],
   "rangeStrategy": "pin",
