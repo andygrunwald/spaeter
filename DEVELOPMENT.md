@@ -181,7 +181,7 @@ wasn't rebuilt after a change.
    domain matches all of its subdomains.
 2. Add a case to `tests/classify.test.js`.
 3. If the site has an oEmbed endpoint, add it to `OEMBED` in `extension/lib/metadata.js`,
-   to `host_permissions` in `manifest.json`, and to the title lookup in `ios/share.cherri`.
+   to `host_permissions` in `manifest.json`, and to the title lookup in `ios/title.cherri`.
 4. Update the table in [`docs/link-classification.md`](docs/link-classification.md).
 5. Rebuild the iPhone Shortcut on a Mac with `make shortcuts` and commit it.
 6. Run `make check`.
