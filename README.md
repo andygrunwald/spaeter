@@ -62,4 +62,4 @@ Remember The Milk.
 
 [MIT](LICENSE). The icons are rendered from [Noto Emoji](https://github.com/googlefonts/noto-emoji)
 (Apache-2.0, see [`extension/icons/LICENSE`](extension/icons/LICENSE)). The MD5
-implementation is [blueimp-md5](https://github.com/blueimp/JavaScript-MD5) (MIT).
+implementation is [js-md5](https://github.com/emn178/js-md5) (MIT).
