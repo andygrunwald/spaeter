@@ -53,7 +53,7 @@ jobs:
         env:
           PUPPETEER_SKIP_DOWNLOAD: "true"
       - run: npm run validate
-      - name: Check that the vendored md5 matches the locked blueimp-md5
+      - name: Check that the vendored md5 matches the locked js-md5
         run: |
           npm run vendor
           git diff --exit-code -- extension/vendor

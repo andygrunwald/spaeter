@@ -27,7 +27,7 @@ smoke: ## Load the extension in headless Chrome and check both UI languages
 
 check: lint test validate smoke ## Run all checks (run before every commit)
 
-vendor: ## Copy blueimp-md5 from node_modules into the extension
+vendor: ## Copy js-md5 from node_modules into the extension
 	npm run vendor
 
 icons: ## Render the extension icons from assets/

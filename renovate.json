@@ -30,8 +30,8 @@
       "groupName": "ESLint"
     },
     {
-      "description": "blueimp-md5 is vendored into the extension and needs a manual `make vendor`",
-      "matchPackageNames": ["blueimp-md5"],
+      "description": "js-md5 is vendored into the extension and needs a manual `make vendor`",
+      "matchPackageNames": ["js-md5"],
       "prBodyNotes": [
         "This package is vendored: run `make vendor` on this branch and commit `extension/vendor/md5.js`. CI fails until the vendored copy matches."
       ]

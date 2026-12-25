@@ -29,7 +29,7 @@ Logs from the background worker are under **service worker** on that card.
 | `make validate` | Static extension checks plus the vendored md5 drift check               |
 | `make smoke`    | Loads the extension in headless Chrome and checks the UI in en and de   |
 | `make check`    | All of the above                                                        |
-| `make vendor`   | Copies blueimp-md5 from `node_modules` into `extension/vendor/`         |
+| `make vendor`   | Copies js-md5 from `node_modules` into `extension/vendor/`              |
 | `make icons`    | Renders `extension/icons/*.png` from `assets/emoji_u1f42e.svg`          |
 | `make zip`      | Packages the extension as `dist/spaeter.zip`                            |
 | `make shortcuts` | Builds and signs `ios/Später.shortcut` (macOS only), see [iPhone Shortcut](#iphone-shortcut) |
@@ -87,7 +87,7 @@ Plain ES modules, no bundler and no build step: the `extension` folder is loaded
 ### RTM API notes
 
 - Every request is signed: `api_sig = md5(secret + key1 + value1 + …)` with keys sorted.
-  Web Crypto has no MD5, hence the vendored blueimp-md5.
+  Web Crypto has no MD5, hence the vendored js-md5.
 - Authentication uses RTM's desktop flow (`rtm.auth.getFrob` → user approves in a tab →
   `rtm.auth.getToken`), which needs no callback URL. The token is stored in
   `chrome.storage.local` with the key and secret.
@@ -214,7 +214,7 @@ New UI strings always go into **every** locale; `make validate` fails otherwise.
 [Renovate](renovate.json) opens update PRs weekly, only for releases that are at least
 14 days old. Nothing merges automatically: every update PR needs a review.
 
-`blueimp-md5` is vendored into the extension: on its update PR, run `make vendor` and
+`js-md5` is vendored into the extension: on its update PR, run `make vendor` and
 commit `extension/vendor/md5.js`. CI fails until the vendored copy matches.
 
 Renovate also updates `CHERRI_VERSION` in the `Makefile`: on that PR, rebuild the iPhone
