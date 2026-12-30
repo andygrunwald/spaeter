@@ -12,6 +12,8 @@ test('classify', async (t) => {
     'https://player.vimeo.com/video/76979871': 'watch',
     'https://www.twitch.tv/videos/123': 'watch',
     'https://www.ardmediathek.de/video/abc': 'watch',
+    'https://media.ccc.de/v/abc': 'watch',
+    'https://www.ccc.de/': 'read',
     'https://open.spotify.com/episode/0krvjS7wn6JsqNgYhFaSyc?si=6x265saHStiTGlEjGW0QGw&utm_source=copy-link': 'listen',
     'https://open.spotify.com/show/2MAi0BvDc6GTFvKFPXnkCL': 'listen',
     'https://spotify.link/AbCdEf': 'listen',

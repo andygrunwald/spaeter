@@ -2,7 +2,7 @@
 
 | Type   | Links from                                                                         |
 |--------|------------------------------------------------------------------------------------|
-| Watch  | YouTube, Vimeo, Twitch, ARD Mediathek                                              |
+| Watch  | YouTube, Vimeo, Twitch, ARD Mediathek, media.ccc.de                                |
 | Listen | Spotify (always, including video podcasts), Apple Podcasts, Overcast, Pocket Casts |
 | Read   | everything else                                                                    |
 
