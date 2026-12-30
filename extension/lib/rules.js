@@ -6,7 +6,7 @@ export const TYPES = ['read', 'watch', 'listen'];
 // A domain also matches all of its subdomains (youtube.com matches m.youtube.com).
 // Everything that matches no domain is "read".
 export const DOMAINS = {
-  watch: ['youtube.com', 'youtu.be', 'vimeo.com', 'twitch.tv', 'ardmediathek.de'],
+  watch: ['youtube.com', 'youtu.be', 'vimeo.com', 'twitch.tv', 'ardmediathek.de', 'media.ccc.de'],
   // Spotify is always "listen", even when oEmbed reports a video podcast as type "video".
   listen: ['spotify.com', 'spotify.link', 'podcasts.apple.com', 'overcast.fm', 'pocketcasts.com', 'pca.st'],
 };
